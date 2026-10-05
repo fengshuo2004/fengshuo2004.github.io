@@ -6,7 +6,9 @@ permalink: /about/
 
 一个在英留学生。会全栈Javascript。2020年六月抱着瞎整的心态用Jekyll Now搭建了这个Github Page博客。
 
-[![codewars](https://www.codewars.com/users/fengshuo2004/badges/small)](https://www.codewars.com/users/fengshuo2004)
+[![Codewars](https://www.codewars.com/users/fengshuo2004/badges/small)](https://www.codewars.com/users/fengshuo2004)
+
+[![BOINCstats](https://www.boincstats.com/signature/-1/user/95237706655/sig.png)](https://www.boincstats.com/stats/-1/user/detail/95237706655/)
 
 ### 开发历程
 
