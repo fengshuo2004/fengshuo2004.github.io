@@ -15,21 +15,42 @@ avatar: https://avatars0.githubusercontent.com/u/25703836
 # Flags below are optional
 #
 
-# Includes an icon in the footer for each username you enter
+# Includes an icon in the footer for each entry below.
+# icon 填 RemixIcon 的类名（https://remixicon.com），例如 ri-github-fill、ri-mastodon-fill、ri-bluesky-fill
+# url 以 http(s):// 或 mailto: 开头时原样使用，否则按站内路径处理（会自动加上 baseurl）
 footer-links:
-  dribbble:
-  email:
-  facebook:
-  flickr:
-  github: fengshuo2004
-  instagram:
-  linkedin:
-  pinterest:
-  rss: /feed.xml # just type anything here for a working RSS icon
-  twitter: fengshuo2004
-  stackoverflow: users/10458341/fengshuo # your stackoverflow profile, e.g. "users/50476/bart-kiers"
-  youtube: channel/UChMMga5D9sw6Buyv1V4qhKA # channel/<your_long_string> or user/<user-name>
-  googleplus: # anything in your profile username that comes after plus.google.com/
+  - title: RSS
+    url: /feed.xml
+    icon: ri-rss-fill
+
+  - title: Twitter
+    url: https://twitter.com/fengshuo2004
+    icon: ri-twitter-fill
+
+  - title: GitHub
+    url: https://github.com/fengshuo2004
+    icon: ri-github-fill
+
+  - title: Stack Overflow
+    url: https://stackoverflow.com/users/10458341/fengshuo
+    icon: ri-stack-overflow-fill
+
+  - title: YouTube
+    url: https://www.youtube.com/channel/UChMMga5D9sw6Buyv1V4qhKA
+    icon: ri-youtube-fill
+
+  # 其它可选图标示例：
+  # - title: Mastodon
+  #   url: https://mastodon.social/@example
+  #   icon: ri-mastodon-fill
+  #
+  # - title: BlueSky
+  #   url: https://bsky.app/profile/example.bsky.social
+  #   icon: ri-bluesky-fill
+  #
+  # - title: Email
+  #   url: mailto:example@example.com
+  #   icon: ri-mail-fill
 
 
 # Enter your Disqus shortname (not your username) to enable commenting on posts

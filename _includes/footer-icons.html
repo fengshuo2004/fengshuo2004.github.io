@@ -1,0 +1,26 @@
+{%- comment -%}
+  页脚图标链接，由 _config.yml 中的 footer-links 列表驱动。
+
+  footer-links:
+    - title: Twitter          # 鼠标悬停提示 / 无障碍标签（可选）
+      url: https://twitter.com/example
+      icon: ri-twitter-fill   # RemixIcon 的类名，见 https://remixicon.com
+
+  url 以 "://" 或 "mailto:" 开头时原样使用，否则按站内路径处理（自动加上 baseurl）。
+  图标类名留空时回退为 ri-link。
+{%- endcomment -%}
+{%- if site.footer-links -%}
+<div class="footer-icons">
+  {%- for link in site.footer-links -%}
+    {%- assign label = link.title | default: link.icon | default: "链接" | escape -%}
+    {%- assign is_external = false -%}
+    {%- if link.url contains "://" or link.url contains "mailto:" -%}
+      {%- assign is_external = true -%}
+      {%- assign link_url = link.url -%}
+    {%- else -%}
+      {%- assign link_url = link.url | relative_url -%}
+    {%- endif -%}
+    <a class="footer-icon" href="{{ link_url }}" title="{{ label }}" aria-label="{{ label }}"{% if is_external %} rel="noopener noreferrer"{% endif %}><i class="{{ link.icon | default: 'ri-link' }}" aria-hidden="true"></i></a>
+  {%- endfor -%}
+</div>
+{%- endif -%}
