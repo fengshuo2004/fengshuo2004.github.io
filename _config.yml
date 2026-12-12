@@ -23,9 +23,9 @@ footer-links:
     url: /feed.xml
     icon: ri-rss-fill
 
-  - title: Twitter
-    url: https://twitter.com/fengshuo2004
-    icon: ri-twitter-fill
+  - title: Mastodon
+    url: https://wxw.moe/@pek97
+    icon: ri-mastodon-fill
 
   - title: GitHub
     url: https://github.com/fengshuo2004
@@ -39,18 +39,9 @@ footer-links:
     url: https://www.youtube.com/channel/UChMMga5D9sw6Buyv1V4qhKA
     icon: ri-youtube-fill
 
-  # 其它可选图标示例：
-  # - title: Mastodon
-  #   url: https://mastodon.social/@example
-  #   icon: ri-mastodon-fill
-  #
-  # - title: BlueSky
-  #   url: https://bsky.app/profile/example.bsky.social
-  #   icon: ri-bluesky-fill
-  #
-  # - title: Email
-  #   url: mailto:example@example.com
-  #   icon: ri-mail-fill
+  - title: 哔哩哔哩
+    url: https://space.bilibili.com/394508763
+    icon: ri-bilibili-fill
 
 
 # Enter your Disqus shortname (not your username) to enable commenting on posts
@@ -62,7 +53,7 @@ google_analytics:
 
 # Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
 # Used for Sitemap.xml and your RSS feed
-url: http://www.hkconnect.org
+url: https://fengshuo2004.github.io
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)
